@@ -48,7 +48,7 @@ export function CropsPage() {
     return map
   }, [varieties])
 
-  // Filter crops based on search query and variety filter
+  // Filter crops based on Search Query and Variety Filter
   const filteredCrops = useMemo(() => {
     const query = searchQuery.trim().toLowerCase()
 
